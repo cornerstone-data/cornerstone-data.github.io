@@ -41,6 +41,21 @@
     <loc>http://pre.render/releases</loc>
   </url>
   <url>
+    <loc>http://pre.render/releases/2026</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/releases/summary-ceda-v1-2026</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/releases/summary-useeio-v1-2026</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/releases/summary-rc-v1-2026</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/releases/change-log-v1-2026</loc>
+  </url>
+  <url>
     <loc>http://pre.render/releases/rc</loc>
   </url>
   <url>
@@ -54,6 +69,9 @@
   </url>
   <url>
     <loc>http://pre.render/factors/whats-in-a-release</loc>
+  </url>
+  <url>
+    <loc>http://pre.render/factors/update-cadence</loc>
   </url>
   <url>
     <loc>http://pre.render/factors/user-guidance</loc>
